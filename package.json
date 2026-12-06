@@ -10,7 +10,7 @@
     "check": "bun x --bun svelte-check --tsconfig ./tsconfig.app.json && bun x --bun tsc -p tsconfig.node.json"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "7.3.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@tsconfig/svelte": "5.0.9",
     "svelte": "5.60.0",
     "svelte-check": "4.7.9",
